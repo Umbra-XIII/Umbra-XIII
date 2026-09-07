@@ -7,7 +7,7 @@ Based in Amman, working remotely.
 
 Everything below is real and running. Nothing here is a screenshot.
 
-→ **[anasnweiran.netlify.app](https://anasnweiran.netlify.app)** — open all four in the browser, right now.
+→ **[anasnweiran.com](https://anasnweiran.com)** — open all four in the browser, right now.
 
 ---
 
@@ -42,6 +42,6 @@ I build with AI. It's how I move from an idea to a working product alone — and
 
 #### Reach me
 
-**anas.ich96@gmail.com** · [LinkedIn](https://www.linkedin.com/in/anas-nweiran) · [Portfolio](https://anasnweiran.netlify.app)
+**anas@anasnweiran.com** · [LinkedIn](https://www.linkedin.com/in/anas-nweiran) · [Portfolio](https://anasnweiran.com)
 
 Open to AI-engineering roles and freelance work, remote.
