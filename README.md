@@ -44,4 +44,4 @@ I build with AI. It's how I move from an idea to a working product alone — and
 
 **anas@anasnweiran.com** · [LinkedIn](https://www.linkedin.com/in/anas-nweiran) · [Portfolio](https://anasnweiran.com)
 
-Open to AI-engineering roles and freelance work, remote.
+Open to freelance and contract work, remote, worldwide.
