@@ -14,7 +14,7 @@ Everything below is real and running. Nothing here is a screenshot.
 #### What I've built
 
 **[SignalCard](https://github.com/Umbra-XIII/signalcard)** — paste a science or tech article URL and get back a shareable card: a 15-second summary plus a 1–10 Substance Score that separates a real finding from hype.
-*Node.js · 226 automated tests · runs fully offline with mock data, no API key needed to try it.*
+*Node.js · 246 automated tests · runs fully offline with mock data, no API key needed to try it.*
 Both the fetched page and the model's own output are treated as hostile — URL vetting, SSRF and injection defences, schema validation on everything that comes back.
 
 **[GENOMIX](https://github.com/Umbra-XIII/genomix)** — a reference site for a molecular-genetics laboratory: 100 tests across 12 categories, every page generated from a single data source rather than hand-written.
